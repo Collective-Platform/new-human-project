@@ -25,12 +25,15 @@ const securityHeaders = [
       "default-src 'self'",
       // Next.js 16 uses Turbopack for both dev and production builds; Turbopack's
       // runtime requires eval() in both environments, so 'unsafe-eval' must be present.
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
+      // Google Tag Manager / Google Analytics domains (see Google's CSP guide for GTM).
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob:",
+      "img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com",
       "font-src 'self'",
       "media-src 'self' https://mqyxc4xvodvuodmx.public.blob.vercel-storage.com",
-      "connect-src 'self' https://vitals.vercel-insights.com",
+      "connect-src 'self' https://vitals.vercel-insights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
+      // The GTM <noscript> fallback loads an iframe from this domain.
+      "frame-src https://www.googletagmanager.com",
       isDev ? "frame-ancestors 'self'" : "frame-ancestors 'none'",
       "base-uri 'self'",
       "form-action 'self'",
