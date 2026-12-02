@@ -6,6 +6,7 @@ const BLOCK_NAMES = {
   5: { en: "Jesus", zh: "耶稣生平" },
   6: { en: "Galatians & Colossians", zh: "加拉太书与歌罗西书" },
   7: { en: "1 Corinthians", zh: "哥林多前书" },
+  8: { en: "2 Corinthians", zh: "哥林多后书" },
 } as const;
 
 const ZH_DIGITS = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"];
