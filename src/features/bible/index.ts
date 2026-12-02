@@ -39,6 +39,8 @@ const BOOK_TO_USFM: Record<string, string> = {
 const CHAPTER_LAST_VERSE: Record<string, number> = {
   "1CO.3": 23,
   "1CO.10": 33,
+  "2CO.4": 18,
+  "2CO.6": 18,
   "COL.3": 25,
   "PHP.3": 21,
 };

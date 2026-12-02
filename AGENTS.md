@@ -120,6 +120,8 @@ DESIGN.md             # Visual design system spec
 
 **Content-as-markdown** — the daily program lives in `data/program/` as `.md` files with Zod-validated frontmatter, loaded at runtime by the content registry (`src/features/content/`). No program content is stored in the DB. Task IDs (`t_` + 26-char ULID) are immutable — see _Critical Constraints_ below.
 
+**Cross-chapter scripture refs** — YouVersion rejects a range over two chapters (`2 Corinthians 1:12-2:4`). `referenceToUsfm` (`src/features/bible/index.ts`) splits it into one request per chapter, but only if the starting chapter's last verse is in `CHAPTER_LAST_VERSE`. When new content has a cross-chapter `scriptureRef`, add that entry (and the book in `BOOK_TO_USFM`). See `data/program/README.md`.
+
 **Passwordless OTP auth** — no passwords. Flow: user enters email → 6-digit OTP sent via MailerSend → user verifies → session cookie set. Sessions stored as hashed tokens in the `sessions` table; the `pendingAuth` table holds pre-verification OTPs. Session user is cached per-request via React cache. Rate limiting is custom via the `rateLimitAttempts` table.
 
 **i18n routing** — all member pages live under `app/[locale]/(member)/`. Use the i18n-aware `Link` from `src/i18n/navigation.ts`, not Next.js's built-in `Link`. UI strings come from `messages/en.json` / `messages/zh.json` via next-intl.

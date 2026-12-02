@@ -39,6 +39,18 @@ pnpm content:new 1 1 info mental-intro Mental
 pnpm content:new 1 1 mood_log mood-log Emotional
 ```
 
+## Scripture references that cross a chapter
+
+A `scriptureRef` such as `"2 Corinthians 1:12-2:4"` runs over two chapters.
+YouVersion rejects cross-chapter ranges, so the app splits it into one request
+for each chapter (`referenceToUsfm` in `src/features/bible/index.ts`).
+
+**When a new block has a cross-chapter reference, add the last verse of the
+starting chapter to `CHAPTER_LAST_VERSE`** in that file. Without it the
+passage does not load. Example: for `1:12-2:4`, add `"2CO.1": 24`. Also add
+the book to `BOOK_TO_USFM` if it is new. Check the last verse count in a Bible
+before you add it.
+
 ## Editing rules
 
 - ✅ Edit any frontmatter field — except `id`.

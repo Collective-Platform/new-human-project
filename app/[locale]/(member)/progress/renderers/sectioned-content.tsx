@@ -49,6 +49,7 @@ export function SectionedContentRenderer({
   const passageRef = localizeScriptureRef(task.passageRef ?? task.scriptureRef ?? "", locale);
   const sections = splitSections(getLocalizedString(task.body, locale));
   const inputs = new Set(task.inputs ?? []);
+  const headingColor = task.category === "Emotional" ? "text-category-emotional" : "text-primary";
   const isBlock4Introduction = task.id === "t_01M0F5SMSTE07DBXVD4W4JBKQP";
 
   return (
@@ -65,6 +66,7 @@ export function SectionedContentRenderer({
           inputs={inputs}
           completionData={completionData}
           stackedOverview={isBlock4Introduction}
+          headingColor={headingColor}
           locale={locale}
           onSaveReflectionAction={onSaveReflectionAction}
           readOnly={readOnly}
@@ -80,6 +82,7 @@ function Section({
   inputs,
   completionData,
   stackedOverview,
+  headingColor,
   locale,
   onSaveReflectionAction,
   readOnly,
@@ -89,6 +92,7 @@ function Section({
   inputs: Set<string>;
   completionData: Record<string, unknown> | null;
   stackedOverview: boolean;
+  headingColor: string;
   locale: string;
   onSaveReflectionAction: (slug: string, text: string) => void | Promise<void>;
   readOnly: boolean;
@@ -128,7 +132,9 @@ function Section({
 
   return (
     <div className="space-y-3">
-      <p className="mb-1 text-sm font-semibold uppercase tracking-widest text-primary">{heading}</p>
+      <p className={`mb-1 text-sm font-semibold uppercase tracking-widest ${headingColor}`}>
+        {heading}
+      </p>
       {markdown && (
         <div className="space-y-2 text-xl leading-8 tracking-tight text-foreground">
           <MarkdownContent>{markdown}</MarkdownContent>
