@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Ready Generosity, Not Pressure"
+  zh: "预备好的乐意，而非勉强"
 passageRef: "2 Corinthians 9:1-5"
 inputs:
   - reflection

@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 9:12-15"
+  zh: "哥林多后书 9:12–15"
 scriptureRef: "2 Corinthians 9:12-15"
 ---

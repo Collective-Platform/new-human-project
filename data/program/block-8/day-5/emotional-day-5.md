@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Give Someone Your Full Attention"
+  zh: "献上你全神贯注的倾听"
 passageRef: "Philippians 2:4"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Examine Yourselves"
+  zh: "总要自己省察"
 passageRef: "2 Corinthians 13:1-14"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Express Appreciation Clearly"
+  zh: "清晰地表达你的欣赏与感激"
 passageRef: "1 Thessalonians 5:11"
 inputs:
   - reflection

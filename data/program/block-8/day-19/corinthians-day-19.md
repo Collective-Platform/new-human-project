@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Weapons Different from the World’s"
+  zh: "不同于世界的兵器"
 passageRef: "2 Corinthians 10:1-6"
 inputs:
   - reflection

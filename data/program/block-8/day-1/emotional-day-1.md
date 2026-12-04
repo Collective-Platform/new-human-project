@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Celebrate Someone Without Comparing"
+  zh: "不带比较地为他人喝彩"
 passageRef: "Romans 12:15"
 inputs:
   - reflection

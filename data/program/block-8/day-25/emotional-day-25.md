@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Build a Shared Rhythm of Care"
+  zh: "建立彼此关怀的共同节奏"
 passageRef: "Hebrews 10:24–25"
 inputs:
   - reflection

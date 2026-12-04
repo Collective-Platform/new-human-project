@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Generosity That Produces Thanksgiving"
+  zh: "生发感谢的慷慨"
 passageRef: "2 Corinthians 9:12-15"
 inputs:
   - reflection

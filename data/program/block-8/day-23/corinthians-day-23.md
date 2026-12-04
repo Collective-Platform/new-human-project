@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Power Made Perfect in Weakness"
+  zh: "能力在人的软弱上显得完全"
 passageRef: "2 Corinthians 12:1-10"
 inputs:
   - reflection

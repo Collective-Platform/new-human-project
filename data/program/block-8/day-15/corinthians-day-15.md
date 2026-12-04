@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Doing What Is Right in the Eyes of All"
+  zh: "在众人面前行光明的事"
 passageRef: "2 Corinthians 8:16-24"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Integrity Without Manipulation"
+  zh: "不带操纵的正直"
 passageRef: "2 Corinthians 1:12-2:4"
 inputs:
   - reflection

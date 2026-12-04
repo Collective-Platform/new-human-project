@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Show Care Through Follow-Through"
+  zh: "借着后续跟进彰显真实的关怀"
 passageRef: "1 John 3:18"
 inputs:
   - reflection

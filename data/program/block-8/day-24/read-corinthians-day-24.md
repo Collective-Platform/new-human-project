@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 12:11-21"
+  zh: "哥林多后书 12:11–21"
 scriptureRef: "2 Corinthians 12:11-21"
 ---

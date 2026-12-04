@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The Aroma of Christ"
+  zh: "基督的香气"
 passageRef: "2 Corinthians 2:12-17"
 inputs:
   - reflection

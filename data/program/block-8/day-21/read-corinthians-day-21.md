@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 11:1-15"
+  zh: "哥林多后书 11:1–15"
 scriptureRef: "2 Corinthians 11:1-15"
 ---

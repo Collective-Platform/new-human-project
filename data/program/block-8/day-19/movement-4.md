@@ -7,6 +7,7 @@ category: Mental
 type: info
 name:
   en: "Movement 4 - New-Strength People"
+  zh: "行动四 — 刚强的子民"
 ---
 
 ## MOVEMENT 4 — New-Strength People

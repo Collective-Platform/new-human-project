@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Move Beyond Your Familiar Circle"
+  zh: "走出你熟悉的舒适圈"
 passageRef: "Romans 15:7"
 inputs:
   - reflection

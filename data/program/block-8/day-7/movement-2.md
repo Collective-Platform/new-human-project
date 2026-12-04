@@ -7,6 +7,7 @@ category: Mental
 type: info
 name:
   en: "Movement 2 - New-Creation People"
+  zh: "行动二 — 新造的子民"
 ---
 
 ## MOVEMENT 2 — New-Creation People

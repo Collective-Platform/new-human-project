@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The Measure God Assigns"
+  zh: "神所量给的界限"
 passageRef: "2 Corinthians 10:7-18"
 inputs:
   - reflection

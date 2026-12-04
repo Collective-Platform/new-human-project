@@ -7,6 +7,7 @@ category: Mental
 type: info
 name:
   en: "Movement 3 - New-Generosity People"
+  zh: "行动三 — 慷慨的子民"
 ---
 
 ## MOVEMENT 3 — New-Generosity People

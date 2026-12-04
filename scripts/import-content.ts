@@ -603,11 +603,18 @@ function replaceENBody(filepath: string, newBody: string): void {
 function updateFrontmatterTitle(filepath: string, field: "en" | "zh", title: string): void {
   const content = readFileSync(filepath, "utf8");
   const re = new RegExp(`^(\\s+${field}:\\s*").*?("\\s*)$`, "m");
+  const safe = title.replace(/"/g, '\\"');
   if (!re.test(content)) {
+    // No name.<field> yet (new block): add it right after name.en.
+    const enRe = /^(  en: ".*")$/m;
+    if (field === "zh" && enRe.test(content)) {
+      const added = content.replace(enRe, `$1\n  zh: "${safe}"`);
+      if (!dryRun) writeFileSync(filepath, added);
+      return;
+    }
     console.warn(`  ⚠ Could not find name.${field} in ${filepath}`);
     return;
   }
-  const safe = title.replace(/"/g, '\\"');
   const updated = content.replace(re, `$1${safe}$2`);
   if (updated !== content && !dryRun) writeFileSync(filepath, updated);
 }

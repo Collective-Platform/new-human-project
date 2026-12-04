@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Treasure in Jars of Clay"
+  zh: "宝贝放在瓦器里"
 passageRef: "2 Corinthians 4:1-12"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "God Loves a Cheerful Giver"
+  zh: "捐得乐意的人是神所喜爱的"
 passageRef: "2 Corinthians 9:6-11"
 inputs:
   - reflection

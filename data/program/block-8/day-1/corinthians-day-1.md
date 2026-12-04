@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The God of All Comfort"
+  zh: "赐各样安慰的神"
 passageRef: "2 Corinthians 1:1-11"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "New Creation"
+  zh: "新造的人"
 passageRef: "2 Corinthians 5:16-17"
 inputs:
   - reflection
