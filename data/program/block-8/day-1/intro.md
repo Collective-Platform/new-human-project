@@ -7,6 +7,7 @@ category: Mental
 type: info
 name:
   en: "Introduction - 2 Corinthians"
+  zh: "简介 — 哥林多后书"
 ---
 
 ## A 25-DAY CHURCH STUDY PLAN

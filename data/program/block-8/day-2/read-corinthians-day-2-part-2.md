@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 2:1-4"
+  zh: "哥林多后书 2:1–4"
 scriptureRef: "2 Corinthians 2:1-4"
 ---

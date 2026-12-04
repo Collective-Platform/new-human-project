@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 10:1-6"
+  zh: "哥林多后书 10:1–6"
 scriptureRef: "2 Corinthians 10:1-6"
 ---

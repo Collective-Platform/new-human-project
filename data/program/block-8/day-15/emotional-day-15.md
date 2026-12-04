@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Make Room for Healthy Joy"
+  zh: "为健康的喜乐留出空间"
 passageRef: "Ecclesiastes 3:1–4"
 inputs:
   - reflection

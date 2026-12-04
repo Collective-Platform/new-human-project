@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 11:16-33"
+  zh: "哥林多后书 11:16–33"
 scriptureRef: "2 Corinthians 11:16-33"
 ---

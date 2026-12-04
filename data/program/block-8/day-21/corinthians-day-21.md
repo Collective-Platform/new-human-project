@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Discernment When Spiritual Claims Impress"
+  zh: "面对震撼属灵宣称时的辨别力"
 passageRef: "2 Corinthians 11:1-15"
 inputs:
   - reflection

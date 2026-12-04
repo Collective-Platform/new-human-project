@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Let Someone Contribute"
+  zh: "接纳他人的付出与贡献"
 passageRef: "1 Corinthians 12:21–26"
 inputs:
   - reflection

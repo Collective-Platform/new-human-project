@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Authority for Building Up"
+  zh: "造就人的权柄"
 passageRef: "2 Corinthians 12:11-21"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "An Eternal Weight of Glory"
+  zh: "极重无比永远的荣耀"
 passageRef: "2 Corinthians 4:13-5:10"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Beholding and Becoming"
+  zh: "敞着脸得以看见并变成主的形状"
 passageRef: "2 Corinthians 3:7-18"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Turn Disappointment Into a Clear Request"
+  zh: "将失望转化为清晰的请求"
 passageRef: "Ephesians 4:15, 25"
 inputs:
   - reflection

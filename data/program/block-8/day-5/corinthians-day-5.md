@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Written on Human Hearts"
+  zh: "写在人心上的荐信"
 passageRef: "2 Corinthians 3:1-6"
 inputs:
   - reflection

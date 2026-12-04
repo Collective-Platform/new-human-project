@@ -7,6 +7,7 @@ category: Mental
 type: info
 name:
   en: "Movement 1 - New-Covenant People"
+  zh: "行动一 — 新约的子民"
 ---
 
 ## MOVEMENT 1 — New-Covenant People

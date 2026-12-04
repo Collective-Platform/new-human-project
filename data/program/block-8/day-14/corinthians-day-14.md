@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Grace That Becomes Generosity"
+  zh: "化作慷慨的恩典"
 passageRef: "2 Corinthians 8:1-15"
 inputs:
   - reflection

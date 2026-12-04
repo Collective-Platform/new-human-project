@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The Ministry of Reconciliation"
+  zh: "劝人与神和好的职分"
 passageRef: "2 Corinthians 5:18-21"
 inputs:
   - reflection

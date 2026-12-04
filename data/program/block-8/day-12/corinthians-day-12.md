@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Do Not Receive Grace in Vain"
+  zh: "不可徒受神的恩典"
 passageRef: "2 Corinthians 6:1-7:1"
 inputs:
   - reflection

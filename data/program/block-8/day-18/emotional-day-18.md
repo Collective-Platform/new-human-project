@@ -7,6 +7,7 @@ category: Emotional
 type: devotional
 name:
   en: "Stay Connected When You Disagree"
+  zh: "在意见分歧时依然保持连结"
 passageRef: "Romans 12:18"
 inputs:
   - reflection

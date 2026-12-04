@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 10:7-18"
+  zh: "哥林多后书 10:7–18"
 scriptureRef: "2 Corinthians 10:7-18"
 ---

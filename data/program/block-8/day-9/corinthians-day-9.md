@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The Love of Christ Compels Us"
+  zh: "基督的爱激励我们"
 passageRef: "2 Corinthians 5:11-15"
 inputs:
   - reflection

@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 8:16-24"
+  zh: "哥林多后书 8:16–24"
 scriptureRef: "2 Corinthians 8:16-24"
 ---

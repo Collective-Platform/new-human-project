@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Forgiveness and Restoration"
+  zh: "饶恕与挽回"
 passageRef: "2 Corinthians 2:5-11"
 inputs:
   - reflection

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "Godly Grief and Repaired Relationships"
+  zh: "依着神的意思忧愁与关系的修复"
 passageRef: "2 Corinthians 7:2-16"
 inputs:
   - reflection

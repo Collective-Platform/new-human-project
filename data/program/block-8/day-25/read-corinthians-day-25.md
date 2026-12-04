@@ -7,5 +7,6 @@ category: Mental
 type: scripture_reading
 name:
   en: "2 Corinthians 13:1-14"
+  zh: "哥林多后书 13:1–14"
 scriptureRef: "2 Corinthians 13:1-14"
 ---

@@ -7,6 +7,7 @@ category: Mental
 type: devotional
 name:
   en: "The Foolishness of Boasting"
+  zh: "“愚妄”的夸口"
 passageRef: "2 Corinthians 11:16-33"
 inputs:
   - reflection
